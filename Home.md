@@ -22,3 +22,5 @@ We need a system which handles the creation and management of teams for the CSCE
 [Pivotal Tracker](https://www.pivotaltracker.com/n/projects/2234689)
 
 [Piazza]()
+
+[Course Website](http://faculty.cs.tamu.edu/ritchey/courses/csce431/winter19)
