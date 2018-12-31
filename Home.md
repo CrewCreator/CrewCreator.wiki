@@ -1,4 +1,5 @@
-Welcome to the CrewCreator wiki!
+## CSCE 431 Project Team Matchmaker and Dashboard:  
+We need a system which handles the creation and management of teams for the CSCE 431 project.  The instructor specifies the projects (with descriptions), the students rank/rate projects and provide other information for matching, then the system matches students to projects in teams.  The instructor can rearrange teams.  The teams can specify links to github, heroku, pivotaltracker, etc.  The website should show build status for all projects (a la [travis.ci](http://travis.ci/)).
 
 ## Agile Schedule
 
