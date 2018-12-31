@@ -9,18 +9,3 @@ We need a system which handles the creation and management of teams for the CSCE
 | 01/03 - 01/05| Alex Le         | Lionell Loh     | 
 | 01/06 - 01/08| Nathan Brockway | Nick Tiner      |
 | 01/09 - 01/12| Reed Hampton    | Alex Le         |
-
-
-## Websites
-
-[Production](https://crewcreator.herokuapp.com)
-
-[Staging](https://crewcreator-staging.herokuapp.com)
-
-[Slack Channel](csce431singap-k7p8665.slack.com)
-
-[Pivotal Tracker](https://www.pivotaltracker.com/n/projects/2234689)
-
-[Piazza]()
-
-[Course Website](http://faculty.cs.tamu.edu/ritchey/courses/csce431/winter19)
