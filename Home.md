@@ -1,8 +1,9 @@
 Welcome to the CrewCreator wiki!
 
-##Agile Schedule
+## Agile Schedule
 
 | Date         | Scrum Master    | Project Manager |
+----------------------------------------------------
 | 12/31 - 01/02| Nick Tiner      | Reed Hampton    |
 | 01/03 - 01/05| Alex Le         | Lionell Loh     | 
 | 01/06 - 01/08| Nathan Brockway | Nick Tiner      |
