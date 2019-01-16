@@ -9,6 +9,7 @@ We need a system which handles the creation and management of teams for the CSCE
 | 01/03 - 01/05| Alex Le         | Lionell Loh     | 
 | 01/06 - 01/08| Nathan Brockway | Nick Tiner      |
 | 01/09 - 01/12| Reed Hampton    | Alex Le         |
+| 01/13 - 01/15| TRAVEL          | TRAVEL          |
 | 01/16 - 01/23| Reed Hampton    | Nathan Brockway |
 | 01/24 - 01/30| Nick Tiner      | Nathan Brockway |
 | 01/31 - 02/06| Alex Le         | Reed Hampton    |
