@@ -15,3 +15,4 @@ We need a system which handles the creation and management of teams for the CSCE
 | 01/31 - 02/06| Alex Le         | Reed Hampton    |
 | 02/07 - 02/13| Nathan Brockway | Reed Hampton    |
 | 02/14 - 02/18| Nathan Brockway | Alex Le         |
+| 02/19 - 02/28| Nick Tiner      | Reed Hampton    |
